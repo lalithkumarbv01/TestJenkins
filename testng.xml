@@ -1,0 +1,14 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Practice Regression Suite" verbose="1">
+    <listeners>
+        <listener class-name="com.practice.listeners.ExtentReportListener"/>
+    </listeners>
+
+    <test name="Regression">
+        <classes>
+            <class name="com.practice.tests.LoginTest"/>
+            <class name="com.practice.tests.WikipediaTest"/>
+            <class name="com.practice.tests.SeleniumSiteTest"/>
+        </classes>
+    </test>
+</suite>
